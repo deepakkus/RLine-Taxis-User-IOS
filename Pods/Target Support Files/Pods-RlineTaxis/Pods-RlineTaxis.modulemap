@@ -1,0 +1,6 @@
+framework module Pods_RlineTaxis {
+  umbrella header "Pods-RlineTaxis-umbrella.h"
+
+  export *
+  module * { export * }
+}

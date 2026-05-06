@@ -1,0 +1,16 @@
+/* 
+  InfoPlist.strings
+  Gofer
+
+  Created by Aman on 28/02/19.
+  Copyright © 2023 TechnoEra Solutions. All rights reserved.
+*/
+
+"NSLocationWhenInUseUsageDescription" = "Gofer移動距離を計算するためにあなたの位置を追跡します.";
+"NSLocationAlwaysUsageDescription" = "Gofer移動距離を計算するためにあなたの位置を追跡します.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Gofer移動距離を計算するためにあなたの位置を追跡します.";
+"NSLocationUsageDescription" = "Gofer移動距離を計算するためにあなたの位置を追跡します.";
+"NSCameraUsageDescription" = "あなたが運転手にあなたの写真を見ることを許すことができるようにカメラアクセスを可能にすることをGofer.";
+"NSPhotoLibraryUsageDescription" = "あなたが運転手にあなたの写真を見ることを許すことができるようにカメラアクセスを可能にすることをGofer.";
+
+"NSMicrophoneUsageDescription" = "Gofer トリップドライバーに連絡するために使用します。";
